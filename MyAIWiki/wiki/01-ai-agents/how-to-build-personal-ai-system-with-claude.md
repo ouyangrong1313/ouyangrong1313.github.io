@@ -63,3 +63,4 @@
 
 - [原文](https://x.com/heynavtoor/status/2055249160782389690)
 - [@heynavtoor](https://x.com/heynavtoor)
+- [[01-ai-agents/Greg-Isenberg-AI-Agent-七步工作系统]]：在个人记忆系统之外，进一步展开 Brief、Skill、Eval、Taste、多 Agent 审阅与草稿优先自动化。

@@ -1,5 +1,12 @@
 # AI Agents Wiki
 
+## Greg Isenberg：搭建可迁移的个人 Agent 工作系统（2026-12-04 新增）
+
+> Greg Isenberg 将 Brief、文件化记忆、Skill、Eval、Taste、多 Agent 审阅和计划任务组成个人 Agent 工作系统。阈值与效果数字属于作者建议或自述，未由原文提供对照实验。
+
+- [[01-ai-agents/Greg-Isenberg-AI-Agent-七步工作系统]] - **核心命题**“把个人工作方式写成 Agent 可读、可复用、可检查的文件和流程”；8 个知识节点覆盖任务简报、文件记忆、任务技能化、评测、品味、授权、隔离并行和草稿优先自动化。
+- [原文拆解](../../raw/Greg-Isenberg-AI-Agent-七步工作系统-digest.md) - 5 个核心观点、7 个分析角度与 21 个开头钩子，标明建议性数字和图片未 OCR 的限制。
+
 ## Karpathy HackerTube：社区共识替代平台算法（2026-11-03 新增）
 
 > Karpathy 用 Claude Code + Opus 5.5 花 2 小时处理 HN 20 年 4300 万条评论，筛出 6454 个视频；人类提意图、AI 完成从 0 到 1 全部实现。
