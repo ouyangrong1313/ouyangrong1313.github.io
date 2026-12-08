@@ -16,6 +16,7 @@ links:
   - "[[01-ai-agents/Agent评测漫谈-由浅入深讲解Agent评测]]"
   - "[[01-ai-agents/叶小钗-Agent评测-维度方法与落地实践]]"
   - "[[01-ai-agents/lencx-Agent开发指南-技术太多-该怎么学]]"
+  - "[[01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化]]"
   - "[[02-ai-coding/MyAIWiki写入规范与验证模板]]"
 date: 2026-12-04
 source: "X Article / Greg Isenberg (@gregisenberg)"
@@ -72,6 +73,7 @@ status: published
 
 - [[01-ai-agents/how-to-build-personal-ai-system-with-claude]]：同样围绕个人文件、记忆、偏好和计划任务；本篇更具体地展开 Brief、Skill、Eval、Taste 和多 Agent。
 - [[01-ai-agents/lencx-Agent开发指南-技术太多-该怎么学]]：从更广的工程视角讨论上下文、权限和 Agent 可靠运行；本篇聚焦个人如何逐步搭建工作系统。
+- [[01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化]]：中文二次整理了相近的工作系统建议，并补充了一份分步启动提示词；与本篇原始指南高度重合。
 
 ## 正文要点
 

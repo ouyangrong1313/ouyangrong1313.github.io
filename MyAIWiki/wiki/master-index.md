@@ -1,6 +1,7 @@
 # AI 知识库索引
 
 ## 最近更新
+- [我看过的全网最全 AI Agent 实战指南：从记忆、Skill 到自动进化，全部讲透了](./01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化.md) — 2026-12-08：文件化记忆、Skill、Eval 与受控自动化的中文二次整理；与 Greg Isenberg 指南高度重合，文中阈值属建议而非验证结果。
 - [Greg Isenberg：如何用好 AI Agent——搭建可迁移的个人工作系统](./01-ai-agents/Greg-Isenberg-AI-Agent-七步工作系统.md) — 2026-12-04：从 Brief、文件化记忆、Skill 与 Eval，延伸到 Taste、隔离并行、计划任务和人工授权；阈值与效果表达均为作者建议或自述。
 - [Greg Isenberg：AI Agent 工作系统 - 原文拆解](../raw/Greg-Isenberg-AI-Agent-七步工作系统-digest.md) — 5 个核心观点、7 个角度与 21 个钩子；保留证据边界。
 - [macOS 应用与用户数据迁移到外置 APFS 磁盘：UU Remote 本机观察](./03-productivity/macOS应用与用户数据迁移到外置APFS磁盘-本机观察.md) — 2026-11-20：单机验证应用签名、原路径兼容和部分数据迁移；Cookie 路径被应用重写、管理员目录留在内置盘，自动更新与重启冷启动未验证，因此仅记录为 observation。
@@ -599,6 +600,8 @@
 - [OpenAI Codex 负责人:产品工作的新形态是什么(Capihom 编译 Lenny 播客)](./02-ai-coding/Capihom-OpenAI-Codex-Andrew-Ambrosino-产品工作新形态.md) - 微信公众号 Capihom 2026-06-30 编译自 Lenny's Podcast 嘉宾 Andrew Ambrosino(OpenAI Codex app product lead):**实现已经变便宜了,最贵的是品味**——Codex 周活 500 万 / OpenAI 内部 100% 员工用 / 产品流程从 90 份文档倒过来成 90 个原型;**8 节点**(产品流程倒过来/品味-调度能力/选对表达媒介/baby-version-代码库/PM-不能取消/Codex-home-base/别和流程绑定-要和结果绑定/Codex周活500万);**核心金句**("实现已经变便宜了,最贵的是品味"/"我听过很多公司说要取消产品角色,这在我看来是个很糟糕的想法"/"专业工具继续存在,AI 补一层接口"/"别执着于现在的流程,要执着于你独特能交付的结果");**6 个对 Seetong 借鉴动作**(Seetong AI Coding 现状体检 90 文档 vs 90 原型 / taste=Seetong 调度能力 欧阳荣+黄松佳从看代码升级为看 90 个实现哪个抓住问题 / Seetong baby version 试点 内部轻量产品代码库快速试 sidebar/pane/chat 交互 / Seetong App 升级=home base 不重做摄像头 SDK 让 AI 理解任务+调用工具+补接口 / 保存好想法等模型跳一下 主人每月"AI 进步观察"笔记 / PM 角色不被简化 黄松佳区域防守而非"所有人叫 builder");**与 [[02-ai-coding/OpenAI最新报告解读-Codex正在进入知识工作的主战场]] [[02-ai-coding/Claude-Code-主动式Agent-Routines]] [[03-productivity/与AI一起做产品的六条原则]] [[03-productivity/Laurel-CPO-Jiaona-Zhang-公司OS]] [[02-ai-coding/字节跳动洪定坤-AI-Coding的实践与探索]] [[02-ai-coding/深思SenseAI-Zach-Lloyd-工厂工程师-不是产品工程师]] 强关联**——同 Capihom 编译主线补完 + AI 时代产品工作形态;**分类理由**:本文是 Codex 团队产品工作方法论(同 Capihom 编译 Codex 主题),与"OpenAI最新报告解读-Codex正在进入知识工作主战场"同源;放 02-ai-coding 比 03-productivity 更贴切(与 Capihom 已有的两条 Codex 主题在同分类),且补完 02-ai-coding 偏"怎么做"(Harness/Loop/Skills)的工具方法论之外"产品工作形态"维度;**透明玻璃自检**:wiki 3.7K(≤8K)/ digest 2.1K(≤4K)/ 节点 8(6-10)/ H2 5(≤5)/ 表格 0(≤2)/ 0 陈词 ⭐⭐⭐
 
 ### AI Agents
+
+- [我看过的全网最全 AI Agent 实战指南：从记忆、Skill 到自动进化，全部讲透了](./01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化.md) — 中文二次整理，涵盖 Brief、文件记忆、Skill、Eval、并行与受控自动化；与 Greg Isenberg 指南高度重合，文中阈值属建议。
 
 - [20 个 AI Agent Skills：从研究到发布的能力栈](./01-ai-agents/AI大模型观察站-Agent-Skills-完整技术栈.md) - 20 个仓库按 Research、Engineering、Create、Grow + Ship 分层；推荐按缺口选择，星数为文章快照。
 - [20 个 AI Agent Skills - 拆解](../raw/AI大模型观察站-Agent-Skills-完整技术栈-digest.md) - 20 项工具目录、作者报告的近似星数与安全边界速查。

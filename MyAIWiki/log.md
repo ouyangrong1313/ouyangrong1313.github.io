@@ -449,6 +449,17 @@
 
 ---
 
+## 2026-12-08
+### ingest | 我看过的全网最全 AI Agent 实战指南：从记忆、Skill 到自动进化，全部讲透了
+- 来源：微信公众号「非著名程序员」；发布：2026-12-07；https://mp.weixin.qq.com/s/6z7fYaKi5cUvzbh0mMPXsw
+- 原文：raw/非著名程序员-AI-Agent实战指南-从Brief到自动化.md
+- 拆解：raw/非著名程序员-AI-Agent实战指南-从Brief到自动化-digest.md
+- wiki：wiki/01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化.md
+- 关联：[[01-ai-agents/Greg-Isenberg-AI-Agent-七步工作系统]]；中文二次整理，与 Greg 指南内容高度重合。
+- 标签： #主题/AI-Agent #主题/个人AI系统 #主题/Agent-Skills #主题/Agent评测 #主题/Agent自动化 #场景/公众号长文
+- 说明：已完成人工提炼；文章中的数字为作者建议，未作为普适效果证据。
+
+
 ## 2026-11-05
 ### ingest | 开源我这折腾了1年的「Agent自动化系统」，愿所有人都能感受Agent的魅力。
 - 来源：https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw
