@@ -5,6 +5,7 @@ date: 2026-12-10 15:30:00 +0800
 categories: [AI, 工程实践]
 tags: [Orca, Claude Code, Codex, 多Agent, AI工作流]
 description: 从原理到落地：权限、MCP、worktree、触发器与治理，一份可以照着做的一人多 Agent 方案。
+image: /assets/img/ai-team/fig-architecture.png
 ---
 
 过去半年，我一直在做同一件事：让 AI 不只是「帮我改一段代码」，而是「替我承担一项工作」。
@@ -41,6 +42,10 @@ description: 从原理到落地：权限、MCP、worktree、触发器与治理�
 
 多 Agent 的真正目的，不是数量好看，而是三件事：**隔离上下文、并行开工、互相评审。**
 
+![图 1：一个 Agent 的循环与三个天花板](/assets/img/ai-team/fig-agent-loop.png)
+
+*图 1：循环没问题，问题是它会满、会堵、会断。*
+
 ## 二、多 Agent 为什么会互相踩
 
 多个人一起干活会抢东西。多个 Agent 也一样，而且它们不会客气。
@@ -57,6 +62,10 @@ Orca 原生解决了第一条：每个任务自动一个 git worktree，各自�
 
 但 worktree 不隔离一切。设备、依赖缓存、环境变量仍然共享。Orca 提供共享目录与环境注入，但不会替你排队抢真机。
 
+![图 2：多 Agent 抢的五种共享资源](/assets/img/ai-team/fig-collision.png)
+
+*图 2：共享的东西，必须显式排队。*
+
 ## 三、一个 Bot 到底由什么组成
 
 看懂这五个部件，你就理解了所有「常驻 Agent」产品的设计。
@@ -70,6 +79,14 @@ Orca 原生解决了第一条：每个任务自动一个 git worktree，各自�
 | 汇报 | 结果回到哪 | 原消息下回复，附 Orca 链接 |
 
 这五件里，最容易被人忽略的是「权限」。很多人把安全寄托在提示词上，比如在 SOUL.md 里写一句「不要 push」。官方文档说得很清楚：有些限制是 Orca 强制的，有些只是「告诉 Bot 的规则」，模型可能不遵守。
+
+![图 3：一个 Bot 的五个部件](/assets/img/ai-team/fig-bot-anatomy.png)
+
+*图 3：触发器、工作区、记忆、权限、汇报，缺一个就退化成聊天窗口。*
+
+![图 4：驾驶舱、值班、工位、治理](/assets/img/ai-team/fig-architecture.png)
+
+*图 4：四层各管一件事，Orca 只覆盖前两层的一部分。*
 
 ## 四、官方文档纠正了我的六个想当然
 
@@ -147,6 +164,10 @@ orca agent hooks status --json
 用 Codex 时，Ask for approval 意味着在你批准前它只能读。需要写时，必须有人批。
 
 钩子这件事要当场查。Orca 会读仓库的 `.claude` 与 `.codex` 配置，还会装自己的状态钩子。如果你本来就有提交前门禁或验证门禁，装完先跑一次提交，确认两个门禁都还在。
+
+![图 5：权限四档，默认最危险](/assets/img/ai-team/fig-permissions.png)
+
+*图 5：官方默认 Full access，新建 Bot 第一件事就是改掉它。*
 
 ## 七、第 1 天：建第一个 Bot
 
@@ -281,6 +302,10 @@ Webhook 是公开入口。任何拿到 URL 的人都能触发，正式使用前�
 
 还有一个容易被忽略的点：**本地聊天与定时不需要 Orca 账号。** 只有 Slack、GitHub、Linear、Webhook 这些连接器走 Orca Cloud。合规紧张时，先用本地入口。
 
+![图 6：五类原生入口，两座桥](/assets/img/ai-team/fig-triggers.png)
+
+*图 6：连接器走 Orca Cloud，本地聊天与定时直连。*
+
 ## 十、第 1 周：worktree、共享目录与检查点
 
 Orca 的默认基分支通常是 `origin/main`。如果你的项目用 `develop`，必须显式选。
@@ -323,6 +348,10 @@ orca worktree set --worktree active \
 | completed | 已验收 |
 
 先用原生检查点。一个 worktree 注释加一个状态，就够日常看进度。跨端账本等第一周结束再补。
+
+![图 7：一任务一 worktree](/assets/img/ai-team/fig-worktrees.png)
+
+*图 7：主仓库不动，三端各在自己的副本里改。*
 
 ## 十一、治理层：Orca 有什么、还缺什么
 
@@ -470,6 +499,10 @@ Google 是例外：它用你自己的 Google Cloud 应用，登录留在本机�
 | 第 2 周 | 三端各一个 Bot，跑通一个真实 Bug | 人工介入不超过两次 |
 
 最终只看一个结果：你下班回家，Bot 干完活停在 Needs you；第二天早上你花五分钟批准，一天能过三四个 Bug。
+
+![图 8：三天跑起来，两周稳住](/assets/img/ai-team/fig-roadmap.png)
+
+*图 8：先跑通一条线，再扩编。*
 
 ## 十七、参考来源
 
