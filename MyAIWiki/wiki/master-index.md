@@ -1,6 +1,8 @@
 # AI 知识库索引
 
 ## 最近更新
+- [让 Agent「看懂」业务数据：本体在搜索运营中的探索与实践](./01-ai-agents/美团技术团队-让Agent看懂业务数据-本体在搜索运营中的探索与实践.md) — 2026-12-11：本体三层建模让取数从周级压到分钟级；幻觉得靠脚本硬门禁加独立 Verifier，消融实验完成率 31.7%→85%。
+- [让 Agent 看懂业务数据 - 速读](./01-ai-agents/美团技术团队-让Agent看懂业务数据-本体在搜索运营中的探索与实践-digest.md) — 五项硬门禁、四类评测指标与 Seetong 可借鉴动作。
 - [我看过的全网最全 AI Agent 实战指南：从记忆、Skill 到自动进化，全部讲透了](./01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化.md) — 2026-12-08：文件化记忆、Skill、Eval 与受控自动化的中文二次整理；与 Greg Isenberg 指南高度重合，文中阈值属建议而非验证结果。
 - [Greg Isenberg：如何用好 AI Agent——搭建可迁移的个人工作系统](./01-ai-agents/Greg-Isenberg-AI-Agent-七步工作系统.md) — 2026-12-04：从 Brief、文件化记忆、Skill 与 Eval，延伸到 Taste、隔离并行、计划任务和人工授权；阈值与效果表达均为作者建议或自述。
 - [Greg Isenberg：AI Agent 工作系统 - 原文拆解](../raw/Greg-Isenberg-AI-Agent-七步工作系统-digest.md) — 5 个核心观点、7 个角度与 21 个钩子；保留证据边界。
