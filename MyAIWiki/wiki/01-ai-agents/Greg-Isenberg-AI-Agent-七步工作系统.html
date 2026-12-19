@@ -1,0 +1,99 @@
+<h1 id="greg-isenberg如何用好-ai-agent搭建可迁移的个人工作系统">Greg Isenberg：如何用好 AI Agent——搭建可迁移的个人工作系统</h1>
+
+<ul>
+  <li>原文标题：How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)</li>
+  <li>X 文章：https://x.com/i/article/2128540039353139200</li>
+  <li>X 帖子：https://x.com/gregisenberg/status/2128546860163879229</li>
+  <li>作者：Greg Isenberg（@gregisenberg）</li>
+  <li>发布：2026-12-03 17:48 UTC（北京时间 2026-12-04）</li>
+  <li>获取时间：2026-12-04</li>
+  <li>原文归档：[[raw/Greg-Isenberg-AI-Agent-七步工作系统]]</li>
+  <li>拆解：[[raw/Greg-Isenberg-AI-Agent-七步工作系统-digest]]</li>
+</ul>
+
+<h2 id="核心结论一句话">核心结论（一句话）</h2>
+
+<p>本文主张，个人 Agent 的持续增益来自模型外可迁移的工作系统：清晰简报、持久记忆、可复用技能、评测、品味标准、并行审阅和受控自动化共同减少重复交代，并让改进可以检查。</p>
+
+<h2 id="分类提炼">分类提炼</h2>
+
+<ul>
+  <li>场景：个人工作流、创业者与知识工作者使用 Coding Agent 或云端 Agent</li>
+  <li>类型：个人 Agent 工作系统搭建指南</li>
+  <li>主轴：从任务说明和文件化上下文，逐步延伸到评测、并行执行和计划任务</li>
+  <li>标签： #主题/AI-Agent #主题/个人AI系统 #主题/Agent-Skills #主题/Agent评测 #主题/上下文工程 #主题/人机协作 #场景/个人生产力</li>
+  <li>证据边界：作者经验与建议；文中没有对照实验来证明效率提升幅度或通用阈值。</li>
+</ul>
+
+<h2 id="知识节点8-个独立概念">知识节点（8 个独立概念）</h2>
+
+<ul>
+  <li><strong>任务简报</strong>：把目标、上下文、完成标准、禁区和检查方式写成可复用的任务说明。</li>
+  <li><strong>文件化记忆</strong>：用普通文本保存个人、语气、事实、决策、人员和项目背景，供不同会话或 Agent 读取。</li>
+  <li><strong>任务技能化</strong>：把完成过并经纠正的重复任务整理成单一职责的操作步骤、触发条件和验收清单。</li>
+  <li><strong>Agent 评测闭环</strong>：用真实案例和明确评分比较设置变化，并把线上失败补入回归案例。</li>
+  <li><strong>品味文件</strong>：通过已接受和已拒绝的作品及理由，外化“什么算好”的个人标准。</li>
+  <li><strong>自治授权</strong>：预先列出 Agent 可自行决定、必须先询问和绝不可执行的动作。</li>
+  <li><strong>隔离并行</strong>：将互不依赖的 Agent 任务放入独立工作区，再由不同模型或角色交叉审阅。</li>
+  <li><strong>草稿优先自动化</strong>：计划任务先做只读读取和草稿产出，经过连续人工确认后再考虑扩大权限。</li>
+</ul>
+
+<h2 id="关联图谱">关联图谱</h2>
+
+<h3 id="上游基于--来自">上游（基于 / 来自）</h3>
+
+<ul>
+  <li>[[01-ai-agents/memory-systems]]：提供 Agent 记忆的通用问题背景；本文落到个人文件夹、更新和清理习惯。</li>
+  <li>[[01-ai-agents/Agent评测漫谈-由浅入深讲解Agent评测]]：提供 Case、评分和回归的评测概念；本文给出面向单一 Skill 的个人实践建议。</li>
+</ul>
+
+<h3 id="下游应用于--验证于">下游（应用于 / 验证于）</h3>
+
+<ul>
+  <li>[[01-ai-agents/叶小钗-Agent评测-维度方法与落地实践]]：可将个人 Skill 的 Case 与打分建议映射到数据集分层、评分器校准和持续回归。</li>
+  <li>[[02-ai-coding/MyAIWiki写入规范与验证模板]]：把可追踪文件、内链和写后检查落实为本地知识库写入流程。</li>
+</ul>
+
+<h3 id="同级横向--并列">同级（横向 / 并列）</h3>
+
+<ul>
+  <li>[[01-ai-agents/how-to-build-personal-ai-system-with-claude]]：同样围绕个人文件、记忆、偏好和计划任务；本篇更具体地展开 Brief、Skill、Eval、Taste 和多 Agent。</li>
+  <li>[[01-ai-agents/lencx-Agent开发指南-技术太多-该怎么学]]：从更广的工程视角讨论上下文、权限和 Agent 可靠运行；本篇聚焦个人如何逐步搭建工作系统。</li>
+  <li>[[01-ai-agents/非著名程序员-AI-Agent实战指南-从Brief到自动化]]：中文二次整理了相近的工作系统建议，并补充了一份分步启动提示词；与本篇原始指南高度重合。</li>
+</ul>
+
+<h2 id="正文要点">正文要点</h2>
+
+<ol>
+  <li><strong>选择每天会用的 Agent，并像交接给新同事一样写 Brief。</strong> 本地文件型和云端常驻型各有取舍，作者建议按日常使用习惯选择、把资料留在普通文件中。Brief 写明 Goal、Context、Done looks like、Avoid、Check your work；任务越大越先定计划，没达到预期时回头改 Brief 并保存。</li>
+  <li><strong>用文件维持跨会话连续性。</strong> 示例 brain/ 包含规则、个人信息、语气、事实、决策、人员、项目与收件箱。作者建议给事实标日期、保留版本、定期检查冲突与过期，并为长任务写短交接文件。</li>
+  <li><strong>从做过的工作提炼 Skill，再以新会话检验。</strong> Skill 应专注单一工作，写清何时触发、步骤、完成条件和常见错误；若新会话仍需补上下文，就把缺失内容补到文件。</li>
+  <li><strong>把 Eval 建在真实失败上。</strong> 作者建议审查过去的运行记录，收集实际案例和优质答案，以 PASS/FAIL 项检查事实、语气和常见错误，并让另一模型担任裁判，再用人工样本校准。调参时锁住案例和评分规则，留出未参与调优的保留样本。</li>
+  <li><strong>将品味与主动性变成工作资产。</strong> taste.md 记录喜欢与不喜欢的实例及理由；另用烦恼清单寻找可自动化问题，并在 AGENTS.md 中区分 Agent 可自行决定与必须询问的事项。</li>
+  <li><strong>并行任务要隔离，审查要有容量意识。</strong> 将边界清晰且可评测的任务拆到独立 worktree 或目录，由协调者汇总、另一个模型审查；从少量任务开始，并以日志和批量审查降低打断。</li>
+  <li><strong>自动化从低风险、可审阅的草稿开始。</strong> 工具连接先从只读邮件和日历开始；每日简报只起草不发送，夜间复盘只提出记忆或技能修改建议。作者的启动提示还建议让 Agent 分步创建文件夹、访谈使用者、挑一个重复任务做 Skill 和 Eval，再讨论计划任务。</li>
+</ol>
+
+<h2 id="解释机制与替代解释">解释机制与替代解释</h2>
+
+<ul>
+  <li><strong>可能机制</strong>：把背景和偏好从对话中移到持久文件，可减少每次重建上下文；把重复流程写成 Skill、把失败样本放进 Eval，则让修正能被后续任务复用和检查。</li>
+  <li><strong>替代解释</strong>：表现差异也可能来自任务选择、领域知识、投入维护系统的时间、工具版本或基础模型差异；本文没有比较这些因素，因此不能把全部差异归因于个人工作系统。</li>
+</ul>
+
+<h2 id="证据与限制">证据与限制</h2>
+
+<ul>
+  <li>正文来自 2026-12-03 的 X Article，通过公开转发接口获取；直接 X 页面在本环境不可读。</li>
+  <li>约 20 个案例、约 30 次历史运行、至少三分之一困难样本、5 个保留样本、每例运行 3 次、95% 停止线和“连续 10 次草稿正确”等均是作者提供的操作建议，不是通用验证结果。</li>
+  <li>“99.9%”等效果表达未附样本、基准或测量过程；Grok Bot 偏好也属于作者个人判断。</li>
+  <li>原文 4 张内嵌图片已在 raw 中保留图片链接，但图片源不可达，本页不推断图中信息。</li>
+</ul>
+
+<h2 id="相关链接">相关链接</h2>
+
+<ul>
+  <li>原文归档：[[raw/Greg-Isenberg-AI-Agent-七步工作系统]]</li>
+  <li>原文拆解：[[raw/Greg-Isenberg-AI-Agent-七步工作系统-digest]]</li>
+  <li>相近主题：[[01-ai-agents/how-to-build-personal-ai-system-with-claude]]、[[01-ai-agents/Agent评测漫谈-由浅入深讲解Agent评测]]、[[01-ai-agents/叶小钗-Agent评测-维度方法与落地实践]]</li>
+</ul>
