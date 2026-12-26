@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680">
+<defs>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+  <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#111827" flood-opacity="0.10"/>
+</filter>
+<marker id="a-gray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#6B7280"/>
+</marker>
+<marker id="a-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#2563EB"/>
+</marker>
+<marker id="a-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#059669"/>
+</marker>
+<marker id="a-amber" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#D97706"/>
+</marker>
+<marker id="a-red" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#DC2626"/>
+</marker>
+<linearGradient id="risk" x1="0" x2="1">
+  <stop offset="0" stop-color="#059669"/>
+  <stop offset="1" stop-color="#DC2626"/>
+</linearGradient>
+</defs>
+<rect width="1120" height="680" fill="#FAFAF8"/>
+<rect x="0" y="0" width="1120" height="680" fill="none" stroke="#E5E7EB"/>
+<text x="56" y="52" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#2563EB" font-weight="700" text-anchor="start" letter-spacing="1.5">FIG. 01  ·  原理</text>
+<text x="56" y="100" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" fill="#111827" font-weight="800" text-anchor="start" letter-spacing="0">一个 Agent 的循环，与它的三个天花板</text>
+<text x="56" y="132" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">循环本身没问题，问题是它会满、会堵、会断。</text>
+<line x1="56" y1="624" x2="1064" y2="624" stroke="#E5E7EB"/>
+<text x="56" y="652" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#6B7280" font-weight="500" text-anchor="start" letter-spacing="0">一人 AI 团队 · Orca 方案</text>
+<text x="1064" y="652" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#6B7280" font-weight="500" text-anchor="end" letter-spacing="0">01 / 08</text>
+<rect x="60" y="190" width="300" height="400" rx="16" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<rect x="60" y="190" width="300" height="6" rx="3" fill="#DC2626"/>
+<text x="80" y="232" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#111827" font-weight="700" text-anchor="start" letter-spacing="0">三个天花板</text>
+<text x="80" y="266" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">上下文有限：资料一多就忘</text>
+<text x="80" y="289" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">只能串行：一次只做一件事</text>
+<text x="80" y="312" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">单点故障：断线就丢进度</text>
+<text x="80" y="335" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0"></text>
+<text x="80" y="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">所以多 Agent 要的是：</text>
+<text x="80" y="381" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">隔离、并行、互评。</text>
+<rect x="760" y="190" width="300" height="400" rx="16" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<rect x="760" y="190" width="300" height="6" rx="3" fill="#059669"/>
+<text x="780" y="232" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#111827" font-weight="700" text-anchor="start" letter-spacing="0">三个真正目的</text>
+<text x="780" y="266" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">隔离上下文：只读自己一摊</text>
+<text x="780" y="289" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">并行开工：三端各干各的</text>
+<text x="780" y="312" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">互相评审：一个写一个挑错</text>
+<text x="780" y="335" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0"></text>
+<text x="780" y="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">不是数量好看。</text>
+<text x="780" y="381" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">是让一个人管得过来。</text>
+<rect x="468" y="212" width="184" height="76" rx="14" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<text x="560" y="246" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#111827" font-weight="700" text-anchor="middle" letter-spacing="0">模型思考</text>
+<text x="560" y="270" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle" letter-spacing="0">决定下一步</text>
+<rect x="618" y="352" width="184" height="76" rx="14" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<text x="710" y="386" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#111827" font-weight="700" text-anchor="middle" letter-spacing="0">调用工具</text>
+<text x="710" y="410" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle" letter-spacing="0">读文件 / 跑命令</text>
+<rect x="468" y="492" width="184" height="76" rx="14" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<text x="560" y="526" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#111827" font-weight="700" text-anchor="middle" letter-spacing="0">环境执行</text>
+<text x="560" y="550" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle" letter-spacing="0">worktree / 真机</text>
+<rect x="318" y="352" width="184" height="76" rx="14" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<text x="410" y="386" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#111827" font-weight="700" text-anchor="middle" letter-spacing="0">观察结果</text>
+<text x="410" y="410" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle" letter-spacing="0">日志 / diff / 截图</text>
+<line x1="600" y1="268" x2="680" y2="352" stroke="#2563EB" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="690" y1="415" x2="610" y2="500" stroke="#2563EB" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="520" y1="505" x2="440" y2="420" stroke="#2563EB" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="442" y1="365" x2="520" y2="282" stroke="#2563EB" stroke-width="2" marker-end="url(#a-blue)"/>
+<text x="560" y="390" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#6B7280" font-weight="700" text-anchor="middle" letter-spacing="0">一个 Agent</text>
+<text x="560" y="414" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="middle" letter-spacing="0">一次只跑一圈</text>
+</svg>
