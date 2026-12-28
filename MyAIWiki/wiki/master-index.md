@@ -1,6 +1,7 @@
 # AI 知识库索引
 
 ## 最近更新
+- [Agent 总犯同样的错？试试把检查前置（shift left）](./02-ai-coding/Agent总犯同样的错-试试把检查前置-shiftleft.md) — 2026-12-28
 - [重磅！Anthropic 公开企业 Agent 落地手册](./01-ai-agents/Datawhale-Anthropic企业Agent落地手册-5阶段13步骤.md) — 2026-12-13：5 阶段 13 步骤，两关筛选需求、验收标准与签字人提前共定、快照评测集、影子模式；核心是把专家判断沉淀成可复用考题。
 - [Anthropic 企业 Agent 落地手册 - 速读](./01-ai-agents/Datawhale-Anthropic企业Agent落地手册-5阶段13步骤-digest.md) — 五阶段动作表、四类需求分流与 Seetong 可借鉴动作。
 - [让 Agent「看懂」业务数据：本体在搜索运营中的探索与实践](./01-ai-agents/美团技术团队-让Agent看懂业务数据-本体在搜索运营中的探索与实践.md) — 2026-12-11：本体三层建模让取数从周级压到分钟级；幻觉得靠脚本硬门禁加独立 Verifier，消融实验完成率 31.7%→85%。

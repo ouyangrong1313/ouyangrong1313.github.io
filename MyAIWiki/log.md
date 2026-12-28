@@ -449,6 +449,15 @@
 
 ---
 
+## 2026-12-28
+### ingest | Agent 总犯同样的错？试试把检查前置（shift left）
+- 来源：https://mp.weixin.qq.com/s/Zq8UAFkVeqosKYLFGvs6lg
+- 原文：raw/Agent总犯同样的错-试试把检查前置-shiftleft.md
+- 拆解：raw/Agent总犯同样的错-试试把检查前置-shiftleft-digest.md
+- wiki：wiki/02-ai-coding/Agent总犯同样的错-试试把检查前置-shiftleft.md
+- 标签： #主题/AI-Coding #主题/AI-Agent #主题/Verification-First #手法/前置检查 #场景/公众号长文
+- 说明：人工精编；8 节点（Shift-Left前置检查 / 自动检查替代提醒 / 检查自测 / 检查前置阶梯 / CLAUDE.md减法 / 技术方案前置 / Lint与类型约束 / 验证成本左移）；核心动作：改错 → 加检查 → 看它报红
+
 ## 2026-12-08
 ### ingest | 我看过的全网最全 AI Agent 实战指南：从记忆、Skill 到自动进化，全部讲透了
 - 来源：微信公众号「非著名程序员」；发布：2026-12-07；https://mp.weixin.qq.com/s/6z7fYaKi5cUvzbh0mMPXsw
