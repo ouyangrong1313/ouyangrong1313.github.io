@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+<defs>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+  <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#111827" flood-opacity="0.10"/>
+</filter>
+<marker id="a-gray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#6B7280"/>
+</marker>
+<marker id="a-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#2563EB"/>
+</marker>
+<marker id="a-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#059669"/>
+</marker>
+<marker id="a-amber" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#D97706"/>
+</marker>
+<marker id="a-red" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+  <path d="M0,0 L8,3 L0,6 Z" fill="#DC2626"/>
+</marker>
+<linearGradient id="risk" x1="0" x2="1">
+  <stop offset="0" stop-color="#059669"/>
+  <stop offset="1" stop-color="#DC2626"/>
+</linearGradient>
+</defs>
+<rect width="1120" height="620" fill="#FAFAF8"/>
+<rect x="0" y="0" width="1120" height="620" fill="none" stroke="#E5E7EB"/>
+<text x="56" y="52" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#2563EB" font-weight="700" text-anchor="start" letter-spacing="1.5">FIG. 05  ·  配置</text>
+<text x="56" y="100" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" fill="#111827" font-weight="800" text-anchor="start" letter-spacing="0">权限有四档，默认是最危险的那档</text>
+<text x="56" y="132" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">别把安全寄托在 SOUL.md 的一句话上。</text>
+<line x1="56" y1="564" x2="1064" y2="564" stroke="#E5E7EB"/>
+<text x="56" y="592" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#6B7280" font-weight="500" text-anchor="start" letter-spacing="0">一人 AI 团队 · Orca 方案</text>
+<text x="1064" y="592" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#6B7280" font-weight="500" text-anchor="end" letter-spacing="0">05 / 08</text>
+<rect x="60" y="200" width="238" height="210" rx="18" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<rect x="60" y="200" width="238" height="8" rx="4" fill="#059669"/>
+<text x="82" y="250" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#111827" font-weight="700" text-anchor="start" letter-spacing="0">Ask for approval</text>
+<text x="82" y="286" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">改文件问你，跑命令也问</text>
+<text x="82" y="308" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">你</text>
+<rect x="82" y="360" w="70" h="32" rx="16.0" fill="#059669" opacity="0.1"/><text x="117.0" y="381.0" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#059669" font-weight="600" text-anchor="middle" letter-spacing="0">推荐</text>
+<text x="82" y="396" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">风险 1/4</text>
+<rect x="314" y="200" width="238" height="210" rx="18" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<rect x="314" y="200" width="238" height="8" rx="4" fill="#2563EB"/>
+<text x="336" y="250" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#111827" font-weight="700" text-anchor="start" letter-spacing="0">Accept edits</text>
+<text x="336" y="286" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">自动接受修改，命令仍可</text>
+<text x="336" y="308" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">能问</text>
+<text x="336" y="396" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">风险 2/4</text>
+<rect x="568" y="200" width="238" height="210" rx="18" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<rect x="568" y="200" width="238" height="8" rx="4" fill="#D97706"/>
+<text x="590" y="250" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#111827" font-weight="700" text-anchor="start" letter-spacing="0">Approve for me</text>
+<text x="590" y="286" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">代你批准常规请求</text>
+<text x="590" y="396" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">风险 3/4</text>
+<rect x="822" y="200" width="238" height="210" rx="18" fill="#FFFFFF" stroke="#D1D5DB" filter="url(#shadow)"/>
+<rect x="822" y="200" width="238" height="8" rx="4" fill="#DC2626"/>
+<text x="844" y="250" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#111827" font-weight="700" text-anchor="start" letter-spacing="0">Full access</text>
+<text x="844" y="286" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">不问，直接干</text>
+<rect x="844" y="360" w="70" h="32" rx="16.0" fill="#DC2626" opacity="0.1"/><text x="879.0" y="381.0" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#DC2626" font-weight="600" text-anchor="middle" letter-spacing="0">最危险</text>
+<text x="844" y="396" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="start" letter-spacing="0">风险 4/4</text>
+<rect x="60" y="448" width="1000" height="10" rx="5" fill="#E5E7EB"/>
+<rect x="60" y="448" width="1000" height="10" rx="5" fill="url(#risk)"/>
+<text x="60" y="486" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#059669" font-weight="600" text-anchor="start" letter-spacing="0">低风险</text>
+<text x="1060" y="486" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#DC2626" font-weight="600" text-anchor="end" letter-spacing="0">高风险</text>
+<rect x="60" y="520" width="1000" height="52" rx="14" fill="#DC2626" opacity="0.08"/>
+<text x="80" y="552" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#DC2626" font-weight="600" text-anchor="start" letter-spacing="0">官方默认是 Full access，新建 Bot 会继承。第一件事：改成 Ask for approval。</text>
+</svg>
